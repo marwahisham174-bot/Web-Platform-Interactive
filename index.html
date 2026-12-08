@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>دور JavaScript في المواقع الإلكترونية</title>
+     <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: "Tahoma", "Segoe UI", Arial, sans-serif;
+      background-color: #f4f7fb;
+      color: #1e293b;
+      line-height: 1.85;
+      transition: background-color 0.3s ease;
+    }
+
+    body.alt-bg {
+      background-color: #e6effa;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 32px;
+      border-radius: 14px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      margin: 0 0 12px 0;
+      color: #0f4c81;
+      font-size: 28px;
+    }
+
+    .student-info p {
+      margin: 4px 0;
+      color: #475569;
+      font-size: 15px;
+    }
+
+    h2 {
+      margin: 26px 0 12px 0;
+      color: #0f4c81;
+      font-size: 21px;
+      border-right: 4px solid #0f4c81;
+      padding-right: 10px;
+    }
+
+    h3 {
+      margin: 18px 0 8px 0;
+      color: #1e3a8a;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 0 0 14px 0;
+      font-size: 16px;
+    }
+
+    .image-box {
+      text-align: center;
+      margin: 22px 0;
+      padding: 16px;
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+    }
+
+    .image-box img {
+      max-width: 300px;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px 0;
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 12px 14px;
+      text-align: right;
+      font-size: 15px;
+    }
+
+    th {
+      background-color: #0f4c81;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    ul {
+      padding-right: 22px;
+      margin: 10px 0 22px 0;
+    }
+
+    li {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    a {
+      color: #0f4c81;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .interactive-box {
+      margin-top: 28px;
+      padding: 20px;
+      background-color: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-right: 4px solid #2563eb;
+      border-radius: 10px;
+    }
+
+    button {
+      background-color: #0f4c81;
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: inherit;
+      cursor: pointer;
+      margin-left: 10px;
+      margin-bottom: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #093256;
+    }
+
+    #welcome-message {
+      margin-top: 12px;
+      margin-bottom: 0;
+      font-weight: bold;
+      color: #065f46;
+      font-size: 16px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px;
+      }
+
+      .container {
+        padding: 18px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      th, td {
+        padding: 9px 10px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+    <h1>دور لغة JavaScript في التفاعل مع المواقع الإلكترونية</h1>
+
+    <p>اسم الطالبة: مروة هشام السيد عبد الرازق ابراهيم دهينه</p>
+    <p>الرقم الجامعي: 2501641</p>
+
+    <h2>المقدمة</h2>
+    <p>
+        دلوقتي مبقاش في حد فينا مش بيفتح موقع كل يوم، سواء عشان يذاكر أو يشتري حاجة أو حتى يضيع وقت.
+        الفكرة إن الموقع لو كان مجرد كلام وصور ثابتة كان هيبقى ممل جداً، ومحدش هيكمل فيه.
+        هنا بقى بيجي دور لغة JavaScript، هي اللي بتخلي الموقع يرد عليا لما أضغط على زرار،
+        أو تظهرلي رسالة لما أكتب بيانات غلط، يعني باختصار هي اللي بتحسسني إن الموقع حي مش مجرد ورقة.
+        في البحث ده هتكلم عن هي بتعمل ايه بالظبط، وازاي بتخلي استخدامنا للمواقع أسهل.
+    </p>
+
+    <h2>صورة توضيحية</h2>
+    <img src="javascript-icon.png" alt="شعار لغة JavaScript" width="300">
+
+    <h2>عرض الموضوع</h2>
+    <h3>يعني ايه JavaScript</h3>
+    <p>
+        هي لغة برمجة خفيفة، بتشتغل جوه المتصفح نفسه زي جوجل كروم.
+        الميزة فيها إنها بتشتغل مع HTML اللي بيعمل شكل الصفحة، و CSS اللي بيعمل الألوان والتنسيق.
+        يعني لو شبهناها ببيت، فـ HTML هو الطوب، و CSS هو الدهان والديكور، و JavaScript هي الكهربا
+        اللي بتخلي كل حاجة تشتغل وتتحرك لما تدوس على المفتاح.
+    </p>
+
+    <h2>هي بتعمل ايه في الموقع؟</h2>
+    <table border="1">
+        <tr>
+            <th>الوظيفة</th>
+            <th>بتعمل ايه بالظبط؟</th>
+        </tr>
+        <tr>
+            <td><strong>التفاعل مع المستخدم</strong></td>
+            <td>لما تضغط على زرار، بيحصل حاجة على طول من غير ما الصفحة تحمل من الأول</td>
+        </tr>
+        <tr>
+            <td><strong>مراجعة البيانات</strong></td>
+            <td>لو نسيت تكتب الايميل أو كتبت رقم غلط في استمارة التسجيل، هي تنبهك قبل ما تبعت</td>
+        </tr>
+        <tr>
+            <td><strong>تغيير المحتوى</strong></td>
+            <td>بتغير الكلام والصور اللي في الصفحة من غير ما تحتاج تعمل تحديث للصفحة كلها</td>
+        </tr>
+        <tr>
+            <td><strong>تحسين تجربة الاستخدام</strong></td>
+            <td>بتخلي الموقع سريع ومريح، زي لما تفتح قايمة تنزل لوحدها أو صورة تكبر لما تقف عليها</td>
+        </tr>
+    </table>
+
+    <h2>ازاي المواقع بتستخدمها؟</h2>
+    <p>في حاجات كتير بنشوفها كل يوم ومش بناخد بالنا إن JavaScript هي اللي عملاها:</p>
+    <ul>
+        <li><strong>الأحداث:</strong> زي لما تدوس على زرار "أضف للعربة" في موقع شراء، هو بيستجيب على طول</li>
+        <li><strong>النماذج:</strong> لما تملي استمارة في موقع الكلية، هي اللي بتتأكد إن بياناتك صح</li>
+        <li><strong>القوائم المتحركة:</strong> زي قايمة الموبايل اللي بتفتح وتقفل لما تدوس عليها</li>
+        <li><strong>الشروط:</strong> هي اللي بتخلي الموقع ياخد قرار، لو دخلت باسورد صح يدخلك، لو غلط يقولك حاول تاني</li>
+    </ul>
+
+    <h2>في مشاكل؟ أكيد</h2>
+    <p>
+        مفيش حاجة كاملة. ساعات JavaScript بتعمل مشاكل، زي إن الموقع يبقى تقيل لو الكود مكتوب غلط،
+        أو إن كل متصفح يفهم الكود بطريقة مختلفة شوية، فالمطور لازم يجرب الموقع على أكتر من متصفح.
+        وكمان لو حد كتب كود مش آمن، ممكن يعمل ثغرة في الموقع. عشان كده لازم الواحد يتعلمها صح
+        ويجرب كتير قبل ما ينشر الموقع.
+    </p>
+
+    <h2>الخاتمه</h2>
+    <p>
+        من اللي شوفناه، نقدر نقول إن JavaScript مش مجرد لغة زيادة، دي هي اللي حولت المواقع
+        من صفحات ثابتة مملة لصفحات بنتعامل معاها. من غيرها كان زمانا لسه بنفتح موقع ونقرا وبس.
+        ولسه بتتطور كل يوم، وأي حد ناوي يشتغل في مجال المواقع لازم يتعلمها كويس.
+    </p>
+
+    <h2>المصادر اللي استخدمتها</h2>
+    <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Adding_interactivity" target="_blank">MDN Web Docs - JavaScript: Adding interactivity</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank">MDN Web Docs - JavaScript Guide</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events" target="_blank">MDN Web Docs - Introduction to events</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript" target="_blank">MDN Web Docs - What is JavaScript</a></li>
+    </ul>
+
+    <div class="interactive-box">
+      <h2>التفاعل مع الصفحة</h2>
+      <button type="button" id="welcome-btn">رسالة ترحيب</button>
+      <p id="welcome-message"></p>
+    </div>
+  </div>
+
+  <script>
+    const welcomeBtn = document.getElementById("welcome-btn");
+    const welcomeMessage = document.getElementById("welcome-message");
+    const bgBtn = document.getElementById("bg-btn");
+
+    welcomeBtn.addEventListener("click", function () {
+      welcomeMessage.textContent = "أهلاً بكِ في صفحتي البحثية حول دور لغة JavaScript في المواقع الإلكترونية!";
+    });
+
+    bgBtn.addEventListener("click", function () {
+      document.body.classList.toggle("alt-bg");
+    });
+  </script>
+</body>
+</html>
